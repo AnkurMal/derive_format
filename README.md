@@ -1,0 +1,1 @@
+Rust like ``` #[derive(Debug)] ``` feature in C++23 using Boost.PFR.
